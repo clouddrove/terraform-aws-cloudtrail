@@ -2,7 +2,7 @@ provider "aws" {
   region = local.region
 }
 locals {
-  region      = "eu-west-1"
+  region      = "ca-central-1"
   name        = "bucket-logs"
   environment = "security"
 }
