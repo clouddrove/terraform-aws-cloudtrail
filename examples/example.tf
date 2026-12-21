@@ -8,7 +8,7 @@ locals {
 }
 module "s3_logs" {
   source  = "clouddrove/s3/aws"
-  version = "2.0.1"
+  version = "2.0.2"
 
   name                    = "${local.name}-bucket-logs"
   environment             = local.environment
